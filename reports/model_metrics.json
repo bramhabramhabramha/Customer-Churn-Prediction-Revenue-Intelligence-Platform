@@ -1,0 +1,159 @@
+{
+  "selected_model": "Logistic Regression",
+  "selection_rule": "Composite score = 60% F2-score + 40% ROC-AUC. F2 prioritises catching churners (recall-weighted) while ROC-AUC rewards overall discrimination and breaks ties between similar models.",
+  "recommended_decision_threshold": {
+    "threshold": 0.32,
+    "precision": 0.4372623574144487,
+    "recall": 0.9224598930481284,
+    "f2": 0.7549234135667396
+  },
+  "metrics": [
+    {
+      "model": "Logistic Regression",
+      "accuracy": 0.7416607523066004,
+      "precision": 0.5086206896551724,
+      "recall": 0.7887700534759359,
+      "f1": 0.6184486373165619,
+      "roc_auc": 0.8415768942623163,
+      "confusion_matrix": [
+        [
+          750,
+          285
+        ],
+        [
+          79,
+          295
+        ]
+      ],
+      "classification_report": "              precision    recall  f1-score   support\n\n    No Churn       0.90      0.72      0.80      1035\n       Churn       0.51      0.79      0.62       374\n\n    accuracy                           0.74      1409\n   macro avg       0.71      0.76      0.71      1409\nweighted avg       0.80      0.74      0.76      1409\n",
+      "f2": 0.7105009631394764,
+      "composite_score": 0.7629313355886125
+    },
+    {
+      "model": "Random Forest",
+      "accuracy": 0.7679205110007097,
+      "precision": 0.5445920303605313,
+      "recall": 0.767379679144385,
+      "f1": 0.6370699223085461,
+      "roc_auc": 0.8432987160608644,
+      "confusion_matrix": [
+        [
+          795,
+          240
+        ],
+        [
+          87,
+          287
+        ]
+      ],
+      "classification_report": "              precision    recall  f1-score   support\n\n    No Churn       0.90      0.77      0.83      1035\n       Churn       0.54      0.77      0.64       374\n\n    accuracy                           0.77      1409\n   macro avg       0.72      0.77      0.73      1409\nweighted avg       0.81      0.77      0.78      1409\n",
+      "f2": 0.709342560312831,
+      "composite_score": 0.7629250226120444
+    },
+    {
+      "model": "CatBoost",
+      "accuracy": 0.758694109297374,
+      "precision": 0.5313653136531366,
+      "recall": 0.7700534759358288,
+      "f1": 0.62882096069869,
+      "roc_auc": 0.8428117492056112,
+      "confusion_matrix": [
+        [
+          781,
+          254
+        ],
+        [
+          86,
+          288
+        ]
+      ],
+      "classification_report": "              precision    recall  f1-score   support\n\n    No Churn       0.90      0.75      0.82      1035\n       Churn       0.53      0.77      0.63       374\n\n    accuracy                           0.76      1409\n   macro avg       0.72      0.76      0.73      1409\nweighted avg       0.80      0.76      0.77      1409\n",
+      "f2": 0.7065750733575461,
+      "composite_score": 0.7610697436967722
+    },
+    {
+      "model": "Decision Tree",
+      "accuracy": 0.7388218594748048,
+      "precision": 0.5051194539249146,
+      "recall": 0.7914438502673797,
+      "f1": 0.6166666666666667,
+      "roc_auc": 0.8304231574052546,
+      "confusion_matrix": [
+        [
+          745,
+          290
+        ],
+        [
+          78,
+          296
+        ]
+      ],
+      "classification_report": "              precision    recall  f1-score   support\n\n    No Churn       0.91      0.72      0.80      1035\n       Churn       0.51      0.79      0.62       374\n\n    accuracy                           0.74      1409\n   macro avg       0.71      0.76      0.71      1409\nweighted avg       0.80      0.74      0.75      1409\n",
+      "f2": 0.710854946913386,
+      "composite_score": 0.7586822311101334
+    },
+    {
+      "model": "LightGBM",
+      "accuracy": 0.7643718949609652,
+      "precision": 0.539622641509434,
+      "recall": 0.7647058823529411,
+      "f1": 0.6327433628318584,
+      "roc_auc": 0.8357591257847012,
+      "confusion_matrix": [
+        [
+          791,
+          244
+        ],
+        [
+          88,
+          286
+        ]
+      ],
+      "classification_report": "              precision    recall  f1-score   support\n\n    No Churn       0.90      0.76      0.83      1035\n       Churn       0.54      0.76      0.63       374\n\n    accuracy                           0.76      1409\n   macro avg       0.72      0.76      0.73      1409\nweighted avg       0.80      0.76      0.78      1409\n",
+      "f2": 0.705824284062591,
+      "composite_score": 0.7577982207514351
+    },
+    {
+      "model": "XGBoost",
+      "accuracy": 0.7608232789212207,
+      "precision": 0.5357833655705996,
+      "recall": 0.7406417112299465,
+      "f1": 0.621773288439955,
+      "roc_auc": 0.8335335451703738,
+      "confusion_matrix": [
+        [
+          795,
+          240
+        ],
+        [
+          97,
+          277
+        ]
+      ],
+      "classification_report": "              precision    recall  f1-score   support\n\n    No Churn       0.89      0.77      0.83      1035\n       Churn       0.54      0.74      0.62       374\n\n    accuracy                           0.76      1409\n   macro avg       0.71      0.75      0.72      1409\nweighted avg       0.80      0.76      0.77      1409\n",
+      "f2": 0.6880278189367742,
+      "composite_score": 0.7462301094302141
+    },
+    {
+      "model": "Gradient Boosting",
+      "accuracy": 0.8041163946061036,
+      "precision": 0.6689655172413793,
+      "recall": 0.5187165775401069,
+      "f1": 0.5843373493975904,
+      "roc_auc": 0.8447544498695393,
+      "confusion_matrix": [
+        [
+          939,
+          96
+        ],
+        [
+          180,
+          194
+        ]
+      ],
+      "classification_report": "              precision    recall  f1-score   support\n\n    No Churn       0.84      0.91      0.87      1035\n       Churn       0.67      0.52      0.58       374\n\n    accuracy                           0.80      1409\n   macro avg       0.75      0.71      0.73      1409\nweighted avg       0.79      0.80      0.80      1409\n",
+      "f2": 0.5431131017336845,
+      "composite_score": 0.6637696409880265
+    }
+  ]
+}

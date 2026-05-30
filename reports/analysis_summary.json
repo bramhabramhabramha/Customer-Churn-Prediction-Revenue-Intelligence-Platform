@@ -1,0 +1,23 @@
+{
+  "rows": 7043,
+  "churn_rate": 0.2653698707936959,
+  "monthly_revenue_at_risk": 139130.85,
+  "statistical_tests": {
+    "contract_vs_churn_chi_square": {
+      "chi2": 1184.5965720837926,
+      "p_value": 5.863038300673391e-258
+    },
+    "monthly_charges_churn_t_test": {
+      "t_statistic": 18.407526676414673,
+      "p_value": 8.592449331547067e-73
+    },
+    "churn_rate_95_ci": {
+      "lower": 0.2550860099099864,
+      "upper": 0.2758482889312696
+    },
+    "monthly_charge_difference_95_ci": {
+      "lower": 11.772345978272353,
+      "upper": 14.580071157412236
+    }
+  }
+}
